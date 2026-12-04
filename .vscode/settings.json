@@ -1,3 +1,8 @@
 {
-  "git.openRepositoryInParentFolders": "never"
+  "git.openRepositoryInParentFolders": "never",
+  "git.ignoredRepositories": [
+    "C:\\Users\\Surface\\OneDrive\\Documents\\Obsidian Vault\\Personal Vault\\University\\Class Material\\Fundamental of Computing\\Lab"
+  ],
+  "git.enableSmartCommit": true,
+  "git.smartCommitChanges": "all"
 }
