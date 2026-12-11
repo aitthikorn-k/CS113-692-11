@@ -20,3 +20,12 @@ C Programming Language
 - %d, %f, %s, %c, %%
 - int, float, string, long, long long, ...
 - sign, unsign, bitwise, bit overflow
+
+## WEEK 2
+git clone = clone Repository fron github to project
+git pull = pull selected branch from repository to project
+
+buffer
+fgets()
+char
+scanf
