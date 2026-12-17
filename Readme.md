@@ -29,3 +29,5 @@ buffer
 fgets()
 char
 scanf
+
+## WEEK 3
